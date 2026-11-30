@@ -1,6 +1,6 @@
 # Sistema TechOS - Gestão de Ordens de Serviço (v4.0 Final)
 [![TechOS CI Pipeline](https://github.com/techos/actions/workflows/ci.yml/badge.svg)](#)
-**Aluno:** Seu Nome | **Turma:** SENAI Belo Jardim | **Docente:** Ryan Oliveira
+**Aluno:** Kauã Marinho de Oliveira | **Turma:** SENAI Belo Jardim | **Docente:** Ryan Oliveira
 
 ## Acesso e Deploy
 **URL de Produção:** `https://techos-app-demo.onrender.com` (Exemplo Nuvem)
